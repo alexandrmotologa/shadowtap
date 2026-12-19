@@ -175,7 +175,7 @@ shadowtap cockpit --db ./data/shadow_diffs.db --port 8989
 ## 6. Directory Structure
 
 ```
-B:\workgit\shadowtap\
+shadowtap/
 ├── cmd/
 │   └── shadowtap/
 │       └── main.go                  # Main entry point and CLI commands
